@@ -1,0 +1,22 @@
+div {
+    width: 80%;
+    margin: auto;
+    height: 100px;
+}
+.bgcolor {
+    background-color: rgb(224, 147, 147);
+}
+.bgimage {
+    background-image: url("/Galeri/batako.webp");
+}
+.bgposition {
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.gradient1 {
+    background: linear-gradient(to right, rgb(244, 33, 33), rgb(251, 251, 116));
+}
+.gradient2 {
+    background: linear-gradient(to bottom, rgb(33, 33, 244), rgb(33, 244, 33));
+}

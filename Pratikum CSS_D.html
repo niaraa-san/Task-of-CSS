@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+<meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Pratikum CSS D</title>
+        <style media="screen"> 
+        .btn-maroon{ 
+            padding:10px; 
+            background: maroon; 
+            color:white;} 
+        .btn-olive{ 
+            padding:10px; 
+            background: olive; 
+            color: white;} 
+        .btn-teal{ 
+            padding:10px; 
+            background: teal; 
+            color: white;} 
+        .solid{ 
+            border-style: solid; 
+            border-width: 4px; 
+            border-color: teal;}     
+        .dotted{       
+            border-style: dotted; 
+            border-width: 4px; 
+            border-color: maroon;     
+        }     
+        .double{       
+            border-style: double; 
+            border-width: 4px; 
+            border-color: olive;     
+        }     
+        .ridge{       
+            border-style: ridge; 
+            border-width: 4px; 
+            border-color: teal;     
+        }     
+        .inset{       
+            border-style: inset; 
+            border-width: 4px; 
+            border-color: maroon;     
+        }     
+        .outset{       
+            border-style: outset; 
+            border-width: 4px; 
+            border-color: olive;     
+        }     
+        .round{       
+            border-radius:20px;     
+        }   
+    </style>
+    </head>
+    <body>     
+        <fieldset>       
+            <legend>Border Style</legend>       
+            <p class="btn-maroon solid"><b>Solid</b></p>       
+            <p class="btn-olive dotted"><b>Dotted</b></p>       
+            <p class="btn-teal ridge"><b>Ridge</b></p>       
+            <p class="btn-maroon double"><b>Double</b></p>       
+            <p class="btn-olive inset"><b>Inset</b></p>       
+            <p class="btn-teal outset"><b>Outset</b></p>     
+        </fieldset>      
+        <fieldset class="round">       
+            <legend>Round Border</legend>       
+            <p class="btn-maroon solid round"><b>Solid</b></p>       
+            <p class="btn-olive dotted round"><b>Dotted</b></p>       
+            <p class="btn-teal ridge round"><b>Ridge</b></p>
+            <p class="btn-maroon double round"><b>Double</b></p>       
+            <p class="btn-olive inset round"><b>Inset</b></p>       
+            <p class="btn-teal outset round"><b>Outset</b></p>     
+        </fieldset>   
+    </body> 
